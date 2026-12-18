@@ -25,4 +25,4 @@
 | [새벽 장애의 담당팀과 운영 권한이 불명확하다](considerations/on-call-ownership.md#basic) | 온콜 · 책임 경계 · 사고 소통 | 기본 → [심화](considerations/on-call-ownership.md#deep) | 10–15 / 15–20분 |
 | [비용 절감 요구와 배포 위험이 충돌한다](considerations/cost-and-change-budget.md#basic) | 비용 · 변경 관리 · 자동화 우선순위 | 기본 → [심화](considerations/cost-and-change-budget.md#deep) | 10–15 / 15–20분 |
 
-공통 진행 기준은 최상위 목차를 따릅니다. 인터뷰 중에는 해설을 읽어주지 말고 지원자의 질문에 맞춰 추가 정보를 공개하세요.
+공통 진행 기준은 최상위 목차를 따릅니다. 인터뷰 중에는 모범 답안과 해설을 읽어주지 말고, 1단계부터 답변을 들은 뒤 다음 단계를 순서대로 공개하세요.

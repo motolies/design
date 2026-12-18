@@ -28,4 +28,4 @@ Java는 JDK 21, Spring은 **Spring Boot 3.5.7**을 기준으로 합니다. 4.1�
 | [대용량 테이블에 컬럼을 추가하는 배포 중 서비스가 멈춘다](senior/large-table-schema-change.md#basic) | 온라인 스키마 변경 · 무중단 이전 · 롤백 | 기본 → [심화](senior/large-table-schema-change.md#deep) | 10–15 / 15–20분 |
 | [결제가 실패했는데 차감된 재고가 돌아오지 않는다](senior/order-saga-compensation.md#basic) | Transactional Outbox/Inbox · 보상 트랜잭션 · 순서와 멱등성 | 기본 → [심화](senior/order-saga-compensation.md#deep) | 10–15 / 15–20분 |
 
-공통 진행 기준은 최상위 목차를 따릅니다. 인터뷰 중에는 해설을 읽어주지 말고 지원자의 질문에 맞춰 추가 정보를 공개하세요.
+공통 진행 기준은 최상위 목차를 따릅니다. 인터뷰 중에는 모범 답안과 해설을 읽어주지 말고, 1단계부터 답변을 들은 뒤 다음 단계를 순서대로 공개하세요.

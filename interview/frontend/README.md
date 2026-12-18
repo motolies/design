@@ -24,4 +24,4 @@
 | [공통 UI 패키지 패치 후 여러 앱이 깨진다](considerations/shared-package-release.md#basic) | 디자인 시스템 · 패키지 호환성 · 빌드 | 기본 → [심화](considerations/shared-package-release.md#deep) | 10–15 / 15–20분 |
 | [테스트는 자주 실패하지만 결제 버그는 놓친다](considerations/flaky-checkout-tests.md#basic) | 테스트 전략 · 회귀 검증 · 멘토링 | 기본 → [심화](considerations/flaky-checkout-tests.md#deep) | 10–15 / 15–20분 |
 
-공통 진행 기준은 최상위 목차를 따릅니다. 인터뷰 중에는 해설을 읽어주지 말고 지원자의 질문에 맞춰 추가 정보를 공개하세요.
+공통 진행 기준은 최상위 목차를 따릅니다. 인터뷰 중에는 모범 답안과 해설을 읽어주지 말고, 1단계부터 답변을 들은 뒤 다음 단계를 순서대로 공개하세요.
