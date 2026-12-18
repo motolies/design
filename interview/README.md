@@ -51,6 +51,7 @@
 |---|---|---|
 | 백엔드 기본 | [쿠폰 상한 기본](backend/junior/coupon-over-issuance.md#basic) + [부분 저장 기본](backend/junior/partial-order-save.md#basic) + [리뷰](common/review-and-mentoring.md#basic) | 30–45분 |
 | 백엔드 심화 | [쿠폰 심화](backend/junior/coupon-over-issuance.md#deep) + [중복 이벤트 심화](backend/senior/duplicate-payment-events.md#deep) + [기술 선택](common/build-or-buy.md#basic) | 40–55분 |
+| 백엔드 DB 중심 | [인덱스·실행 계획 기본](backend/junior/slow-order-search-index.md#basic) + [스키마 변경 심화](backend/senior/large-table-schema-change.md#deep) + [일정과 품질](common/deadline-and-quality.md#basic) | 35–50분 |
 | 프론트엔드 기본 | [검색 역전](frontend/basic/search-result-race.md#basic) + [모바일·접근성](frontend/basic/mobile-dialog-layout.md#basic) + [일정과 품질](common/deadline-and-quality.md#basic) | 30–45분 |
 | 프론트엔드 심화 | [캐시 심화](frontend/advanced/stale-product-cache.md#deep) + [배포 오류 심화](frontend/advanced/white-screen-release.md#deep) + [패키지 운영](frontend/considerations/shared-package-release.md#basic) | 40–55분 |
 | DevOps 기본 | [자원 부족](devops/basic/resource-pressure.md#basic) + [배포 요청 실패](devops/basic/deployment-request-failures.md#basic) + [온콜](devops/considerations/on-call-ownership.md#basic) | 30–45분 |
